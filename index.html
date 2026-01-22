@@ -1,59 +1,76 @@
 <!DOCTYPE html>
 <html lang="de">
 <head>
-  <meta charset="UTF-8" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Solo Travel Groups – Barcelona</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <style>
-    body { font-family: Arial, sans-serif; max-width: 600px; margin: 40px auto; }
-    h1 { font-size: 28px; }
-    label { display: block; margin-top: 15px; }
-    input, select, button {
-      width: 100%;
-      padding: 10px;
-      margin-top: 5px;
+    /* Grunddesign */
+    body {
+      font-family: 'Roboto', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f9f9f9;
+      color: #333;
     }
-    button { margin-top: 25px; }
+    header {
+      background: linear-gradient(90deg, #ff6b6b, #f06595);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2em;
+    }
+    main {
+      max-width: 700px;
+      margin: 40px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    iframe {
+      width: 100%;
+      height: 1200px; /* passend für dein Formular */
+      border: none;
+      border-radius: 10px;
+    }
+    footer {
+      text-align: center;
+      margin: 40px 0;
+      font-size: 0.9em;
+      color: #777;
+    }
+    @media (max-width: 480px) {
+      header h1 { font-size: 2em; }
+      main { padding: 20px; }
+      iframe { height: 1400px; } /* auf kleinen Bildschirmen etwas größer */
+    }
   </style>
 </head>
 <body>
 
-<h1>Reise nicht alleine nach Barcelona 🇪🇸</h1>
-<p>Wir matchen 3–5 Soloreisende mit ähnlichen Plänen und erstellen einen gemeinsamen Reiseplan.</p>
+<header>
+  <h1>Reise nicht alleine nach Barcelona 🇪🇸</h1>
+  <p>Wir bringen 3–5 Soloreisende mit ähnlichen Plänen zusammen und erstellen einen gemeinsamen Reiseplan.</p>
+</header>
 
-<form action="waiting.html">
-  <label>Zeitraum – von
-    <input type="date" required>
-  </label>
+<main>
+  <!-- Google Form Embed -->
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfw4EAZmWoNrjbqtiY6OT3Hh7q2YqM8XUOgciM2cuE8hxYk_A/viewform?embedded=true">Wird geladen…</iframe>
+</main>
 
-  <label>Zeitraum – bis
-    <input type="date" required>
-  </label>
-
-  <label>Reisestil
-    <select required>
-      <option>Aktiv & Erkunden</option>
-      <option>Chillig & Genuss</option>
-      <option>Mix</option>
-    </select>
-  </label>
-
-  <label>Social Level
-    <select required>
-      <option>Ruhig</option>
-      <option>Offen</option>
-    </select>
-  </label>
-
-  <label>E-Mail-Adresse
-    <input type="email" required>
-  </label>
-
-  <button type="submit">Gruppe finden</button>
-</form>
-
-<p style="font-size:12px;margin-top:20px;">
-  Kein Reiseveranstalter. Buchungen erfolgen individuell.
-</p>
+<footer>
+  Kein Reiseveranstalter. Buchungen erfolgen individuell.<br>
+  &copy; 2026 Solo Travel Groups
+</footer>
 
 </body>
 </html>
